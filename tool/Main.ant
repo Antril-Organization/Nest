@@ -6,6 +6,7 @@ import System;
 import System.IO;
 import System.Diagnostics;
 import System.Text;
+import System.Collections;
 
 into namespace NestTool
 {
@@ -362,7 +363,7 @@ into namespace NestTool
 			{
 				StringBuilder text = new StringBuilder();
 				text.Append("// Made by `larva nest migrate add`: every migration, in order. db.Migrate(Migrations.All()) applies the ones a\n");
-				text.Append("// database has not had.\n\nimport System;\nimport Nest;\n\n");
+				text.Append("// database has not had.\n\nimport System;\nimport System.Collections;\nimport Nest;\n\n");
 				str indent = Open(text, space);
 				text.Append(indent + "public static class Migrations\n" + indent + "{\n" + indent + "\tpublic:\n");
 				text.Append(indent + "\t\tstatic All() : List<Migration>\n" + indent + "\t\t{\n");
