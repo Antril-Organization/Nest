@@ -5,6 +5,8 @@
 
 import System;
 import System.Data;
+import System.Collections;
+import System.Runtime.Quoting;
 
 into namespace Nest
 {
