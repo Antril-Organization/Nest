@@ -4,7 +4,7 @@ chunk PROJ:
    name: NestTool,
    type: tool,
    command: nest,
-   version: v0.4,
+   version: v0.8.0,
    author: Antril Organization,
    description: Migrations for Nest databases from the model the code declares
 
